@@ -1,0 +1,16 @@
+[Unit]
+Description=CrystalClouds Discord Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/crystalclouds_bot
+Environment=PYTHONUNBUFFERED=1
+Environment=DISCORD_TOKEN=your_token_here
+ExecStart=/usr/bin/python3 /root/crystalclouds_bot/main.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
